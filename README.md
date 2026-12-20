@@ -1,3 +1,7 @@
+> [!WARNING]
+> No longer actively maintained due to the release of Linear Workbench
+> https://linear.app/workbench
+
 # Chord
 
 > Connect Linear together with the tools you use to build.
